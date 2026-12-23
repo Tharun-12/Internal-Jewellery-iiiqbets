@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Page, Text, View, Document, StyleSheet, Image } from "@react-pdf/renderer";
-import logo1 from '../../../../Components/Pages/Images/newfriends_logo.jpg'
+import logo1 from '../../../Pages/Images/Company_logo.png';
 import { toWords } from "number-to-words";
 import QRCode from "qrcode";
 
@@ -20,11 +20,12 @@ const styles = StyleSheet.create({
         boldText: {
                 fontWeight: "bold",
         },
-        image1: {
-                width: '90%',
-                height: 100,
-                marginTop: 0,
-        },
+       image1: {
+                   width: '75%',
+                   height: 75,
+                   objectFit: 'contain',
+                   marginTop: 0,
+                },
         image2: {
                 marginTop: 0,
         },
@@ -195,6 +196,7 @@ const styles = StyleSheet.create({
         logoContainer: {
                 width: '100%',
                 alignItems: 'center',
+                justifyContent: 'center',
                 marginBottom: 5,
         },
         companyAddress: {
