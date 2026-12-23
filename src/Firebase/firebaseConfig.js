@@ -1,13 +1,14 @@
-
 import { initializeApp } from "firebase/app";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAU68StjdiX6bD2OlmMqrs0sbUcdBnnemU",
-  authDomain: "jewelleryapp-65114.firebaseapp.com",
-  projectId: "jewelleryapp-65114",
-  storageBucket: "jewelleryapp-65114.firebasestorage.app",
-  messagingSenderId: "206697975797",
-  appId: "1:206697975797:web:fc13d2d29c75c12ea61abc"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
 };
 
 const app = initializeApp(firebaseConfig);
+
+export default app;
