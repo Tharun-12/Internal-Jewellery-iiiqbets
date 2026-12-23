@@ -22,10 +22,11 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
   image1: {
-    width: '90%',
-    height: 100,
-    marginTop: 0,
-  },
+  width: 220,
+  height: 40,
+  objectFit: 'contain',
+  marginTop: 0,
+},
   image2: {
     marginTop: 0,
   },
@@ -164,11 +165,13 @@ const styles = StyleSheet.create({
     fontStyle: 'italic',
   },
   // New styles for the updated layout
-  logoContainer: {
-    width: '100%',
-    alignItems: 'center',
-    marginBottom: 5,
-  },
+ logoContainer: {
+  width: '100%',
+  alignItems: 'center',
+  justifyContent: 'center',
+  marginTop: 3,
+  marginBottom: 8,
+},
   companyAddress: {
     textAlign: 'center',
     fontSize: 8,
